@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# El hilo de soberanía\n\nDe la ficción de Le Guin a tus datos. El contenido de esta bóveda habla de lo mismo que el taller.","x":-420,"y":-380,"width":620,"height":140,"color":"6"},
+		{"id":"n1","type":"file","file":"Los desposeídos.md","x":-820,"y":-120,"width":300,"height":920},
+		{"id":"n2","type":"file","file":"Anarres.md","x":-460,"y":-120,"width":280,"height":920},
+		{"id":"n4","type":"file","file":"Ensayos/Discurso National Book Awards 2014.md","x":500,"y":-180,"width":320,"height":250},
+		{"id":"n5","type":"text","text":"**Resistencia**\n\n«Cualquier poder humano puede ser resistido y cambiado por seres humanos.»","x":500,"y":140,"width":320,"height":170,"color":"4"},
+		{"id":"n6","type":"text","text":"**Local-first · soberanía digital**\n\nTus notas son archivos `.md` en tu carpeta. Sin servidor, sin nube obligatoria, sin intermediario.\n\nLa misma pregunta de [[Anarres]], aplicada a tus datos: ¿de quién es lo tuyo?","x":-20,"y":590,"width":440,"height":210,"color":"5"},
+		{"id":"n3","type":"file","file":"Anarquismo.md","x":60,"y":-100,"width":280,"height":440}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"n1","fromSide":"right","toNode":"n2","toSide":"left"},
+		{"id":"e2","fromNode":"n2","fromSide":"right","toNode":"n3","toSide":"left"},
+		{"id":"e3","fromNode":"n3","fromSide":"right","toNode":"n4","toSide":"left"},
+		{"id":"e4","fromNode":"n4","fromSide":"bottom","toNode":"n5","toSide":"top"},
+		{"id":"e5","fromNode":"n5","fromSide":"bottom","toNode":"n6","toSide":"right","label":"de la ficción a la práctica"},
+		{"id":"e6","fromNode":"n3","fromSide":"bottom","toNode":"n6","toSide":"top","label":"la misma pregunta"}
+	]
+}

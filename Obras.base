@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.hasTag("obra")
+properties:
+  note.fecha:
+    displayName: Año
+  note.saga:
+    displayName: Saga
+  note.premios:
+    displayName: Premios
+  note.mundo:
+    displayName: Mundo
+views:
+  - type: table
+    name: Todas las obras
+    order:
+      - file.name
+      - fecha
+      - saga
+      - premios
+      - mundo
+  - type: table
+    name: Ciclo Hainish
+    filters:
+      and:
+        - saga == "Hainish"
+    order:
+      - file.name
+      - fecha
+      - premios
