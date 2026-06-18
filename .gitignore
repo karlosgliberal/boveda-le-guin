@@ -1,11 +1,8 @@
 # macOS
 .DS_Store
 
-# Obsidian — estado local de cada usuario (no debe viajar con el kit)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/workspace.json.bak
-.obsidian/cache
+# Obsidian — la config se genera al abrir la carpeta como bóveda; no viaja con el kit
+.obsidian/
 
 # Papelera interna de Obsidian
 .trash/

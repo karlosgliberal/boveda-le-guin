@@ -7,8 +7,10 @@ La hemos llenado con la vida y la obra de **Ursula K. Le Guin** (1929–2018) �
 ## Cómo abrir esto
 
 1. Instala Obsidian → https://obsidian.md
-2. `Abrir carpeta como bóveda` y elige **esta carpeta** (`vault-le-guin`).
+2. `Abrir carpeta como bóveda` y elige **esta carpeta** (`boveda-le-guin`).
 3. Ya está. Empieza por [[Ursula K Le Guin]].
+
+Fíjate en una cosa: al abrirla, Obsidian crea dentro una carpeta oculta llamada `.obsidian`. Ahí es donde guarda **tu** configuración (plugins activos, tema, ajustes). No venía en la descarga a propósito: una carpeta de archivos `.md` es solo eso, archivos; convertirla en bóveda —y generar esa configuración— es algo que haces **tú**, en tu máquina. Esa carpeta también es tuya.
 
 ## Qué hay dentro
 
@@ -19,7 +21,7 @@ La hemos llenado con la vida y la obra de **Ursula K. Le Guin** (1929–2018) �
 
 ## Plugins
 
-Esta bóveda usa **solo plugins integrados (core)** de Obsidian: grafo, backlinks, esquema, notas diarias, plantillas, lienzo (Canvas) y bases de datos (Bases). Todo de fábrica, sin instalar nada de terceros.
+Esta bóveda no necesita ningún plugin de terceros: todo funciona con los **plugins integrados (core)** de Obsidian — grafo, backlinks, esquema, notas diarias, plantillas, lienzo (Canvas) y bases de datos (Bases). Algunos vienen activados de fábrica; otros (Plantillas, Notas diarias) los activas en `Ajustes → Plugins esenciales`.
 
 En el taller vimos cómo instalar **un plugin de comunidad** (Calendar) y **un tema**. Si quieres replicarlo en casa:
 
